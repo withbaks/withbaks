@@ -4,7 +4,7 @@ Designer, senior software engineer, and founder in Lagos. I build products acros
 
 - Senior software engineer at **[PortalXG](https://www.portalxg.com)**: CRM and AI for Dubai real estate agencies
 - CTO at **[Win Draw Lose](https://windraworlose.com)**: a competition platform with vision-based stat tracking
-- Founder of **[Avnify](https://avnify.com)** (social payments)
+- Founder of **[Avnify](https://avnify.com)** (The Gen Z Bank)
 
 **Working with**
 
